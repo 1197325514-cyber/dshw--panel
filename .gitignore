@@ -1,0 +1,32 @@
+# 原始数据（不要上传GitHub）
+data/raw/
+第三次作业数据/
+
+# Stata 日志和临时文件
+*.log
+*.smcl
+*.stswp
+data/clean/*.dta
+
+# Python 临时文件
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Quarto 构建缓存
+_freeze/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 编辑器和IDE
+.vscode/
+.idea/
+.claude/
+*.swp
+*.swo
+*~
+
+/.quarto/
+**/*.quarto_ipynb

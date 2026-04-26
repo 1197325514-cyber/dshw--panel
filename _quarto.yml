@@ -1,0 +1,73 @@
+project:
+  type: book
+  output-dir: docs
+
+book:
+  title: "上市公司资本结构影响因素分析"
+  subtitle: "基于中国A股上市公司2010-2025年面板数据"
+  author: "林川胜"
+  date: "2026-04-26"
+  date-format: "YYYY年MM月DD日"
+
+  sidebar:
+    title: "Panel Homework"
+    style: floating
+    search: true
+    background: light
+    tools:
+      - icon: github
+        href: https://github.com/1197325514-cyber/dshw--panel
+      - icon: house-fill
+        href: https://1197325514-cyber.github.io/dshw--panel/
+
+  page-footer:
+    center: |
+      学号：25210071 | 作者：林川胜
+    right: |
+      课程：金融数据分析与建模
+
+  site-url: https://1197325514-cyber.github.io/dshw--panel/
+  repo-url: https://github.com/1197325514-cyber/dshw--panel
+  repo-actions: [edit, issue]
+
+  chapters:
+    - index.qmd
+    - qmd/01_intro.qmd
+    - qmd/02_data.qmd
+    - qmd/03_results.qmd
+    - qmd/04_robustness.qmd
+    - qmd/05_conclusion.qmd
+
+format:
+  html:
+    theme: cosmo
+    css: style.css
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    linestretch: 1.5
+    fontsize: 11pt
+    link-external-newwindow: true
+    code-fold: true
+    code-summary: "显示代码"
+    code-tools: true
+    fig-width: 8
+    fig-height: 6
+    fig-dpi: 150
+
+bibliography: references.bib
+lang: zh-CN
+
+execute:
+  freeze: auto
+  echo: false
+  warning: false
+  message: false
+
+crossref:
+  fig-title: "图"
+  tbl-title: "表"
+  eq-title: "公式"
+  fig-prefix: "图"
+  tbl-prefix: "表"
+  eq-prefix: "公式"
