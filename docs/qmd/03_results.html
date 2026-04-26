@@ -58,26 +58,7 @@ div.sourceCode
 @media screen {
 pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
-/* CSS for citations */
-div.csl-bib-body { }
-div.csl-entry {
-  clear: both;
-}
-.hanging-indent div.csl-entry {
-  margin-left:2em;
-  text-indent:-2em;
-}
-div.csl-left-margin {
-  min-width:2em;
-  float:left;
-}
-div.csl-right-inline {
-  margin-left:2em;
-  padding-left:1em;
-}
-div.csl-indent {
-  margin-left: 2em;
-}</style>
+</style>
 
 
 <script src="../site_libs/quarto-nav/quarto-nav.js"></script>
@@ -466,7 +447,7 @@ Lev_{it} = \alpha_i + \lambda_t + \beta_{NPR}\, NPR_{it} + \boldsymbol{\gamma}'\
 </ul>
 <p>这一结果与 Pearson 相关系数 <span class="math inline">\(\rho(NPR, Lev) = -0.306^{***}\)</span>（参见 <code>output/tables/correlation_matrix.txt</code>）方向一致。控制了公司固定效应后系数绝对值反而扩大，说明跨公司的异质性平均效应（如行业、规模、产权）部分掩盖了”利润越多杠杆越低”的内部时变机制；TWFE 暴露出的就是真正的企业层面的优序融资行为。</p>
 <blockquote class="blockquote">
-<p><strong>理论判定</strong>：该结果<strong>强烈支持优序融资理论</strong>（<span class="citation" data-cites="myers1984corporate">Myers 和 Majluf (<a href="#ref-myers1984corporate" role="doc-biblioref">1984年</a>)</span>），同时<strong>拒绝</strong>权衡理论（其预测 NPR 系数应为正——盈利能力越强可获得更多税盾，应更高杠杆）。</p>
+<p><strong>理论判定</strong>：该结果<strong>强烈支持优序融资理论</strong>，同时<strong>拒绝</strong>权衡理论（其预测 NPR 系数应为正——盈利能力越强可获得更多税盾，应更高杠杆）。</p>
 </blockquote>
 </section>
 <section id="控制变量与既有理论的一致性" class="level4" data-number="3.1.3.2">
@@ -475,7 +456,7 @@ Lev_{it} = \alpha_i + \lambda_t + \beta_{NPR}\, NPR_{it} + \boldsymbol{\gamma}'\
 <li><strong>Size（β=0.0729</strong>*，t≈15）**：规模越大，杠杆率越高，与 Pearson 相关系数（<span class="math inline">\(\rho = 0.500^{***}\)</span>）方向一致。大公司由于”大而不倒”预期、品牌信用、规模经济等原因更容易获得债务融资。</li>
 <li><strong>Tang（β=0.1310</strong>*，t≈6）**：有形资产作为抵押品，每提高 10 个百分点对应 Lev 提高约 1.31 个百分点，与权衡理论一致。</li>
 <li><strong>Growth（β=0.0215</strong>，p=0.022）**：成长型公司更依赖外部融资，与”投资需求超过内部留存”逻辑一致，但弱显著（5% 边缘）。</li>
-<li><strong>NDTS（β=0.064，不显著）</strong>：DeAngelo &amp; Masulis (1980) 预测非债务税盾对债务税盾形成替代，全样本中未识别出显著替代效应，但<strong>国企子样本中显著为负（-1.35</strong>* ）**——这是一个值得关注的子样本特征。</li>
+<li><strong>NDTS（β=0.064，不显著）</strong>：非债务税盾理论预测非债务税盾对债务税盾形成替代，全样本中未识别出显著替代效应，但<strong>国企子样本中显著为负（-1.35</strong>* ）**——这是一个值得关注的子样本特征。</li>
 </ul>
 </section>
 </section>
@@ -561,10 +542,10 @@ Lev_{it} = \alpha_i + \lambda_t + \beta_{NPR}\, NPR_{it} + \boldsymbol{\gamma}'\
 </section>
 <section id="反常发现的理论讨论" class="level3" data-number="3.1.5">
 <h3 data-number="3.1.5" class="anchored" data-anchor-id="反常发现的理论讨论"><span class="header-section-number">3.1.5</span> 3.1.5 反常发现的理论讨论</h3>
-<p>经典文献预期：国企因政府隐性担保而信息不对称程度较低 → 优序融资特征较弱（<span class="citation" data-cites="饶育蕾2009"><span class="nocase">饶育蕾 和 crowded</span> (<a href="#ref-饶育蕾2009" role="doc-biblioref">2009年</a>)</span>）。然而本研究结果<strong>与之相反</strong>：国企的 NPR 系数绝对值反而更大。可能的解释机制如下。</p>
+<p>经典文献预期：国企因政府隐性担保而信息不对称程度较低 → 优序融资特征较弱。然而本研究结果<strong>与之相反</strong>：国企的 NPR 系数绝对值反而更大。可能的解释机制如下。</p>
 <section id="解释1预算软约束与被动去杠杆" class="level4" data-number="3.1.5.1">
 <h4 data-number="3.1.5.1" class="anchored" data-anchor-id="解释1预算软约束与被动去杠杆"><span class="header-section-number">3.1.5.1</span> 解释1：预算软约束与”被动去杠杆”</h4>
-<p>在 Kornai (1986) 提出的预算软约束下，国企历史上可能积累了过度负债。当盈利改善时，国企面临<strong>双重约束</strong>：</p>
+<p>在预算软约束理论下，国企历史上可能积累了过度负债。当盈利改善时，国企面临<strong>双重约束</strong>：</p>
 <ul>
 <li>内部：央企国企杠杆率监管（如国资委的”一利五率”考核要求资产负债率不高于警戒线）</li>
 <li>外部：供给侧改革”三去一降一补”政策性去杠杆压力</li>
@@ -658,14 +639,6 @@ Lev_{it} = \alpha_i + \lambda_t + \beta_{NPR}\, NPR_{it} + \boldsymbol{\gamma}'\
 
 <!-- -->
 
-<div id="refs" class="references csl-bib-body hanging-indent" role="list">
-<div id="ref-myers1984corporate" class="csl-entry" role="listitem">
-Myers, Stewart C, 和 Nicholas S Majluf. 1984年. <span>《Corporate financing and investment decisions when firms have information that investors do not have》</span>. <em>Journal of Financial Economics</em> 13 (2): 187～221.
-</div>
-<div id="ref-饶育蕾2009" class="csl-entry" role="listitem">
-<span class="nocase">饶育蕾, 和 贺 crowded</span>. 2009年. <span>《中国上市公司资本结构的产权制度背景》</span>. <em>中南大学学报(社会科学版)</em> 15 (2): 232～37.
-</div>
-</div>
 </section>
 
 </main> <!-- /main -->
@@ -1198,14 +1171,14 @@ Myers, Stewart C, 和 Nicholas S Majluf. 1984年. <span>《Corporate financing a
 <span id="cb1-59"><a href="#cb1-59" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-60"><a href="#cb1-60" aria-hidden="true" tabindex="-1"></a>这一结果与 Pearson 相关系数 $\rho(NPR, Lev) = -0.306^{***}$（参见 <span class="in">`output/tables/correlation_matrix.txt`</span>）方向一致。控制了公司固定效应后系数绝对值反而扩大，说明跨公司的异质性平均效应（如行业、规模、产权）部分掩盖了"利润越多杠杆越低"的内部时变机制；TWFE 暴露出的就是真正的企业层面的优序融资行为。</span>
 <span id="cb1-61"><a href="#cb1-61" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-62"><a href="#cb1-62" aria-hidden="true" tabindex="-1"></a><span class="at">&gt; **理论判定**：该结果**强烈支持优序融资理论**（@myers1984corporate），同时**拒绝**权衡理论（其预测 NPR 系数应为正——盈利能力越强可获得更多税盾，应更高杠杆）。</span></span>
+<span id="cb1-62"><a href="#cb1-62" aria-hidden="true" tabindex="-1"></a><span class="at">&gt; **理论判定**：该结果**强烈支持优序融资理论**，同时**拒绝**权衡理论（其预测 NPR 系数应为正——盈利能力越强可获得更多税盾，应更高杠杆）。</span></span>
 <span id="cb1-63"><a href="#cb1-63" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-64"><a href="#cb1-64" aria-hidden="true" tabindex="-1"></a><span class="fu">#### （2）控制变量：与既有理论的一致性</span></span>
 <span id="cb1-65"><a href="#cb1-65" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-66"><a href="#cb1-66" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**Size（β=0.0729***，t≈15）**：规模越大，杠杆率越高，与 Pearson 相关系数（$\rho = 0.500^{***}$）方向一致。大公司由于"大而不倒"预期、品牌信用、规模经济等原因更容易获得债务融资。</span>
 <span id="cb1-67"><a href="#cb1-67" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**Tang（β=0.1310***，t≈6）**：有形资产作为抵押品，每提高 10 个百分点对应 Lev 提高约 1.31 个百分点，与权衡理论一致。</span>
 <span id="cb1-68"><a href="#cb1-68" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**Growth（β=0.0215**，p=0.022）**：成长型公司更依赖外部融资，与"投资需求超过内部留存"逻辑一致，但弱显著（5% 边缘）。</span>
-<span id="cb1-69"><a href="#cb1-69" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**NDTS（β=0.064，不显著）**：DeAngelo &amp; Masulis (1980) 预测非债务税盾对债务税盾形成替代，全样本中未识别出显著替代效应，但**国企子样本中显著为负（-1.35*** ）**——这是一个值得关注的子样本特征。</span>
+<span id="cb1-69"><a href="#cb1-69" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**NDTS（β=0.064，不显著）**：非债务税盾理论预测非债务税盾对债务税盾形成替代，全样本中未识别出显著替代效应，但**国企子样本中显著为负（-1.35*** ）**——这是一个值得关注的子样本特征。</span>
 <span id="cb1-70"><a href="#cb1-70" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-71"><a href="#cb1-71" aria-hidden="true" tabindex="-1"></a><span class="fu">### 3.1.4 产权异质性（M2a vs M2b）</span></span>
 <span id="cb1-72"><a href="#cb1-72" aria-hidden="true" tabindex="-1"></a></span>
@@ -1244,11 +1217,11 @@ Myers, Stewart C, 和 Nicholas S Majluf. 1984年. <span>《Corporate financing a
 <span id="cb1-105"><a href="#cb1-105" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-106"><a href="#cb1-106" aria-hidden="true" tabindex="-1"></a><span class="fu">### 3.1.5 反常发现的理论讨论</span></span>
 <span id="cb1-107"><a href="#cb1-107" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-108"><a href="#cb1-108" aria-hidden="true" tabindex="-1"></a>经典文献预期：国企因政府隐性担保而信息不对称程度较低 → 优序融资特征较弱（@饶育蕾2009）。然而本研究结果**与之相反**：国企的 NPR 系数绝对值反而更大。可能的解释机制如下。</span>
+<span id="cb1-108"><a href="#cb1-108" aria-hidden="true" tabindex="-1"></a>经典文献预期：国企因政府隐性担保而信息不对称程度较低 → 优序融资特征较弱。然而本研究结果**与之相反**：国企的 NPR 系数绝对值反而更大。可能的解释机制如下。</span>
 <span id="cb1-109"><a href="#cb1-109" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-110"><a href="#cb1-110" aria-hidden="true" tabindex="-1"></a><span class="fu">#### 解释1：预算软约束与"被动去杠杆"</span></span>
 <span id="cb1-111"><a href="#cb1-111" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-112"><a href="#cb1-112" aria-hidden="true" tabindex="-1"></a>在 Kornai (1986) 提出的预算软约束下，国企历史上可能积累了过度负债。当盈利改善时，国企面临**双重约束**：</span>
+<span id="cb1-112"><a href="#cb1-112" aria-hidden="true" tabindex="-1"></a>在预算软约束理论下，国企历史上可能积累了过度负债。当盈利改善时，国企面临**双重约束**：</span>
 <span id="cb1-113"><a href="#cb1-113" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-114"><a href="#cb1-114" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>内部：央企国企杠杆率监管（如国资委的"一利五率"考核要求资产负债率不高于警戒线）</span>
 <span id="cb1-115"><a href="#cb1-115" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>外部：供给侧改革"三去一降一补"政策性去杠杆压力</span>

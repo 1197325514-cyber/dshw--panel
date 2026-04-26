@@ -55,7 +55,6 @@ format:
     fig-height: 6
     fig-dpi: 150
 
-bibliography: references.bib
 lang: zh-CN
 
 execute:

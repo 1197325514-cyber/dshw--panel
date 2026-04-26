@@ -74,7 +74,7 @@ M_iy 让 NPR 系数仅收缩 1.4%，但 M1' IFE 让其收缩 34%，说明 IFE �
 
 ### 4.2.1 模型设定
 
-@bai2009 的交互固定效应模型允许潜在因子在不同公司上有异质载荷：
+交互固定效应模型允许潜在因子在不同公司上有异质载荷：
 
 $$
 Lev_{it} = \alpha_i + \beta\, NPR_{it} + \theta\, m2\_growth_t + \boldsymbol{\lambda}_i' \boldsymbol{f}_t + \boldsymbol{\gamma}'\boldsymbol{X}_{it} + \varepsilon_{it}
@@ -120,14 +120,14 @@ $$
 **理论意义**：
 
 1. 货币宽松环境降低融资成本，企业更愿意借债扩张
-2. 这一发现与 Fan, Titman & Twite (2012) 跨国研究中"宽松货币 → 高杠杆"的结论一致
+2. 这一发现与已有跨国研究中"宽松货币 → 高杠杆"的结论一致
 3. 提示**宏观货币周期对资本结构有独立解释力**，超越了个体盈利能力的影响
 
 **(3) NDTS 符号反转并显著**：
 
 - M1: $\hat{\beta}_{NDTS} = +0.064$（不显著）
 - M1' IFE: $\hat{\beta}_{NDTS} = -0.448^{**}$（5% 水平显著）
-- IFE 控制了潜在因子（很可能包含行业层面的折旧节奏、固定资产投资周期等），分离出了 NDTS 与 Lev 的真实替代关系——**支持 DeAngelo & Masulis (1980) 的非债务税盾替代效应假说**
+- IFE 控制了潜在因子（很可能包含行业层面的折旧节奏、固定资产投资周期等），分离出了 NDTS 与 Lev 的真实替代关系——**支持非债务税盾替代效应假说**
 
 **(4) Growth 系数变化**：从 0.022（M1）变为 0.009（M1'），仍正向但更弱。一致性的解释是 IFE 吸收了"成长机会-货币环境"的共变模式。
 
@@ -304,7 +304,7 @@ $Size^* \approx 21.94$ 对应总资产约 $e^{21.94} \approx 33.7$ 亿元——�
 
 ### 4.5.1 模型设定
 
-@hansen1999 的面板门槛模型，以 Size 为门槛变量：
+面板门槛模型，以 Size 为门槛变量：
 
 $$
 Lev_{it} = \alpha_i + \beta_1 NPR_{it} \cdot \mathbf{1}[Size_{it} \leq \gamma] + \beta_2 NPR_{it} \cdot \mathbf{1}[Size_{it} > \gamma] + \boldsymbol{\gamma}' \boldsymbol{X}_{it} + \varepsilon_{it}
